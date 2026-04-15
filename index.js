@@ -1,14 +1,27 @@
-
 import { Pinecone } from '@pinecone-database/pinecone';
 import OpenAI from 'openai';
 import dotenv from 'dotenv';
 dotenv.config();
-import fs from 'fs';
+
 
 const pc = new Pinecone({ apiKey: process.env.PINE_KEY });
 const openai = new OpenAI({ apiKey: process.env.OPEN_API_KEY });
 
 const indexName = 'developer-quickstart-js';
+
+import mongoose from 'mongoose';
+import User from './model/User.js';
+
+async function connectDB() {
+  try {
+    await mongoose.connect(process.env.MONGO_URI);
+    console.log('MongoDB connected');
+  } catch (error) {
+    console.error('MongoDB connection error:', error);
+    throw error;
+  }
+}
+
 
 function buildChunkText(user) {
   return `
@@ -103,39 +116,58 @@ async function ensureIndex() {
 }
 
 async function main() {
-  const user = JSON.parse(fs.readFileSync('./user.json'));
+await connectDB();
 
+  console.log('Connected to DB:', mongoose.connection.db.databaseName);
+  
+  // Total users count
+  const totalUsers = await User.countDocuments();
+  console.log(`Total users in DB: ${totalUsers}`);
+  
   await ensureIndex();
   const index = pc.index(indexName);
 
-  const text = buildChunkText(user);
+  // Fetch users with displayStatus: true
+  const users = await User.find({ displayStatus: true }).lean();
+  console.log(`Filtered users (displayStatus: true): ${users.length}`);
+  console.log(`Found ${users.length} users to process`);
 
-  const embedding = await openai.embeddings.create({
-    model: "text-embedding-3-small",
-    input: text
-  });
-  console.log("emberding",embedding)
-   console.log("Token usage:");
-console.log("Prompt tokens:", embedding.usage.prompt_tokens);
-console.log("Total tokens:", embedding.usage.total_tokens);
+  let successCount = 0;
+  for (let i = 0; i < users.length; i++) {
+    const user = users[i];
+    try {
+      const text = buildChunkText(user);
+      const embedding = await openai.embeddings.create({
+        model: "text-embedding-3-small",
+        input: text
+      });
 
-  const vector = embedding.data[0].embedding;
+      console.log(`Processing user ${i+1}/${users.length}: ${user.basicDetails?.firstName} ${user.basicDetails?.secondName} (${user._id})`);
+      console.log("Token usage:", embedding.usage.prompt_tokens, "total:", embedding.usage.total_tokens);
 
-  await index.upsert([
-    {
-      id: user._id || "tempid",
-      values: vector,
-      metadata: {
-  text,
-  name: `${user.basicDetails?.firstName} ${user.basicDetails?.secondName}`,
-  email: user.basicDetails.email,
-  city: user.basicDetails?.city,
-  role: user.basicDetails?.currentRole,
-  organization: user.basicDetails?.currentOrganization,
-  type: "user-profile"
-}
+      const vector = embedding.data[0].embedding;
+
+      await index.upsert([{
+        id: user._id.toString(),
+        values: vector,
+        metadata: {
+          text,
+          name: `${user.basicDetails?.firstName} ${user.basicDetails?.secondName}`,
+          email: user.basicDetails?.email,
+          city: user.basicDetails?.city,
+          role: user.basicDetails?.currentRole,
+          organization: user.basicDetails?.currentOrganization,
+          type: "user-profile"
+        }
+      }]);
+      successCount++;
+    } catch (error) {
+      console.error(`Error processing user ${user._id}:`, error.message);
     }
-  ]);
+  }
+
+  await mongoose.connection.close();
+  console.log(`Processed ${successCount}/${users.length} users successfully`);
 }
 
 
@@ -174,7 +206,7 @@ async function maina() {
   // 🔥 Only generate query embedding
   const queryEmbedding = await openai.embeddings.create({
     model: "text-embedding-3-small",
-    input: "Email: word@gmail.com Software engineer Microsoft Mentor Bangalore"
+    input: "live in jaipur"
   });
 
   console.log("Token usage:");
@@ -198,5 +230,4 @@ console.log("Matches:", matches);
 }
 
 // main();
-
 maina();

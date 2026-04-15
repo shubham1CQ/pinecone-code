@@ -1,0 +1,135 @@
+{
+    "_id": "6901beba38dd3d9d1267cf04sss",
+    "userName": "shubham-chouhan",
+    "basicDetails": {
+        "email": "word@gmail.com",
+        "role": 3,
+        "_id": "6901beba38dd3d9d1267cf04",
+        "firstName": "Shubham",
+        "middleName": "Singh",
+        "secondName": "Chouhan",
+        "mobile": "9823987239",
+        "image": "basic-user-profile/6901beba38dd3d9d1267cf04/original/6901beba38dd3d9d1267cf04-basicDetails-1770096908910.jpg",
+        "imageBackUp": "https://s3.ap-south-1.amazonaws.com/sm-360-testing/basic-user-profile/6901beba38dd3d9d1267cf04",
+        "address": "",
+        "pincode": "110033",
+        "city": "Chandigarh",
+        "introduction": "kLiving in Bangalore with frequent travel to Mumbai, Hyderabad, and Pune for work and weekend getaways. Currently a Product Engineer at Microsoft building scalable cloud solutions, and a remote tech mentor at Codebloom helping young developers grow. Focused on innovation, growth, remote collaboration, work-life balance; described as fast-paced, tech-driven, globally connected.Living in Bangalore with frequent travel to Mumbai, Hyderabad, and Pune for work and weekend getaways. Currently a Product Engineer at Microsoft building scalable cloud solutions, and a remote tech mentor at Codebloom helping young developers grow. Focused on innovation, growth, remote collaboration, work-life balance; described as fast-paced, tech-driven, globally",
+        "quote": "dfsgsdf",
+        "joy": "ghdgn",
+        "contentLinks": [
+            {
+                "link": "sdfs",
+                "description": "",
+                "_id": "6904a88b612b72dde516691e"
+            }
+        ],
+        "currentOrganization": "CQ",
+        "currentRole": "SDE",
+        "otherSocialHandles": [],
+        "twitter": "",
+        "instagram": "",
+        "linkedIn": "",
+        "imageVariants": {
+            "blurry": "https://s3.ap-south-1.amazonaws.com/sm-360-testing/basic-user-profile/6901beba38dd3d9d1267cf04/blurry/6901beba38dd3d9d1267cf04-basicDetails-1770096912092.jpg",
+            "thumb": "https://s3.ap-south-1.amazonaws.com/sm-360-testing/basic-user-profile/6901beba38dd3d9d1267cf04/thumb/6901beba38dd3d9d1267cf04-basicDetails-1770096911705.jpg",
+            "small": "basic-user-profile/6901beba38dd3d9d1267cf04/small/6901beba38dd3d9d1267cf04-basicDetails-1770096912511.jpg",
+            "medium": "basic-user-profile/6901beba38dd3d9d1267cf04/medium/6901beba38dd3d9d1267cf04-basicDetails-1770096912972.jpg",
+            "original": "basic-user-profile/6901beba38dd3d9d1267cf04/original/6901beba38dd3d9d1267cf04-basicDetails-1770096908910.jpg"
+        },
+        "backupPhone": "+919823987239",
+        "countryCode": "+91",
+        "imageUrl": "https://s3.ap-south-1.amazonaws.com/sm-360-testing/basic-user-profile/6901beba38dd3d9d1267cf04/medium/6901beba38dd3d9d1267cf04-basicDetails-1770096912972.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAVQDFOWWGJECMBQQU%2F20260415%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260415T121214Z&X-Amz-Expires=900&X-Amz-Signature=cbbde1b296717d261c50c71810e614fb56db3d26f5fbc14f8b119193b5b9f2ec&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "bluredImageUrl": "https://s3.ap-south-1.amazonaws.com/sm-360-testing/basic-user-profile/6901beba38dd3d9d1267cf04/blurry/6901beba38dd3d9d1267cf04-basicDetails-1770096912092.jpg"
+    },
+    "profileStatus": "approved",
+    "earlyLifeData": {
+        "birthCity": "dfg",
+        "hometownCity": "dfg",
+        "universities": [
+            {
+                "name": "fdgf",
+                "course": "dfg",
+                "location": "dfg",
+                "_id": "6902f2646e579da947134ad8"
+            }
+        ],
+        "schools": [
+            {
+                "name": "dfg",
+                "location": "dfg",
+                "_id": "6902f2646e579da947134ad9"
+            }
+        ],
+        "earlyLifeTags": [
+            "df",
+            "fgdf",
+            "dfg",
+            "dfgdfg",
+            "fg",
+            "r6r"
+        ],
+        "earlyLifeSummary": "kLiving in Bangalore with frequent travel to Mumbai, Hyderabad, and Pune for work and weekend getaways. Currently a Product Engineer at Microsoft building scalable cloud solutions, and a remote tech mentor at Codebloom helping young developers grow. Focused on innovation, growth, remote collaboration, work-life balance; described as fast-paced, tech-driven, globally connected.Living in Bangalore with frequent travel to Mumbai, Hyderabad, and Pune for work and weekend getaways. Currently a Product Engineer at Microsoft building scalable cloud solutions, and a remote tech mentor at Codebloom helping young developers grow. Focused on innovation, growth, remote collaboration, work-life balance; described as fast-paced, tech-driven, globally",
+        "videoUrl": "https://s3.ap-south-1.amazonaws.com/sm-360-testing/SM360/onboarding/6901beba38dd3d9d1267cf04/6902ee046e579da9471349ec/recorded-video-1761799681955.webm?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAVQDFOWWGJECMBQQU%2F20260415%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260415T121213Z&X-Amz-Expires=900&X-Amz-Signature=312174b4fa9694687c127d598dfc51608a48d53715a2292a12684081d9b9f127&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "selectedThumbnailUrl": "https://s3.ap-south-1.amazonaws.com/sm-360-testing/SM360/onboarding/6901beba38dd3d9d1267cf04/6902ee046e579da9471349ec/thumbnails/6902ee046e579da9471349ec_thumbnail_1.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAVQDFOWWGJECMBQQU%2F20260415%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260415T121213Z&X-Amz-Expires=900&X-Amz-Signature=634176eaf765c861b21aca71195131f5629a81616a3bea1307dfa63ea79cff41&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "profilePicture": "https://s3.ap-south-1.amazonaws.com/sm-360-testing/basic-user-profile/6901beba38dd3d9d1267cf04/medium/6901beba38dd3d9d1267cf04-basicDetails-1770096912972.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAVQDFOWWGJECMBQQU%2F20260415%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260415T121214Z&X-Amz-Expires=900&X-Amz-Signature=cbbde1b296717d261c50c71810e614fb56db3d26f5fbc14f8b119193b5b9f2ec&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "fileType": "video"
+    },
+    "professionalLifeData": {
+        "firstJob": {
+            "companyName": "hfgh",
+            "roles": [
+                "dfg"
+            ],
+            "_id": "6902eed16e579da947134a3c"
+        },
+        "subsequentJobs": [
+            {
+                "_id": "6902ef046e579da947134a4e",
+                "companyName": "",
+                "roles": []
+            }
+        ],
+        "professionalLifeTags": [
+            "dfg",
+            "dfr",
+            "er",
+            "erd",
+            "cv",
+            "t"
+        ],
+        "professionalLifeSummary": "kLiving in Bangalore with frequent travel to Mumbai, Hyderabad, and Pune for work and weekend getaways. Currently a Product Engineer at Microsoft building scalable cloud solutions, and a remote tech mentor at Codebloom helping young developers grow. Focused on innovation, growth, remote collaboration, work-life balance; described as fast-paced, tech-driven, globally connected.Living in Bangalore with frequent travel to Mumbai, Hyderabad, and Pune for work and weekend getaways. Currently a Product Engineer at Microsoft building scalable cloud solutions, and a remote tech mentor at Codebloom helping young developers grow. Focused on innovation, growth, remote collaboration, work-life balance; described as fast-paced, tech-driven, globally",
+        "videoUrl": "https://s3.ap-south-1.amazonaws.com/sm-360-testing/SM360/onboarding/6901beba38dd3d9d1267cf04/6902eebc6e579da947134a24/recorded-video-1761799864883.webm?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAVQDFOWWGJECMBQQU%2F20260415%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260415T121213Z&X-Amz-Expires=900&X-Amz-Signature=284d058a9b0f172c2a296c6cd458615d4b8b006793cd7486c127c6c4cd46577d&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "selectedThumbnailUrl": "https://s3.ap-south-1.amazonaws.com/sm-360-testing/SM360/onboarding/6901beba38dd3d9d1267cf04/6902eebc6e579da947134a24/thumbnails/6902eebc6e579da947134a24_thumbnail_1.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAVQDFOWWGJECMBQQU%2F20260415%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260415T121213Z&X-Amz-Expires=900&X-Amz-Signature=340ec0f54a14c7af5d4232cf0c78da8a8db87aed4373f47a2bcce2f714c6cfc7&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "profilePicture": "https://s3.ap-south-1.amazonaws.com/sm-360-testing/basic-user-profile/6901beba38dd3d9d1267cf04/medium/6901beba38dd3d9d1267cf04-basicDetails-1770096912972.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAVQDFOWWGJECMBQQU%2F20260415%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260415T121214Z&X-Amz-Expires=900&X-Amz-Signature=cbbde1b296717d261c50c71810e614fb56db3d26f5fbc14f8b119193b5b9f2ec&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "fileType": "video"
+    },
+    "currentLifeData": {
+        "currentLifeSummary": "kLiving in Bangalore with frequent travel to Mumbai, Hyderabad, and Pune for work and weekend getaways. Currently a Product Engineer at Microsoft building scalable cloud solutions, and a remote tech mentor at Codebloom helping young developers grow. Focused on innovation, growth, remote collaboration, work-life balance; described as fast-paced, tech-driven, globally connected.Living in Bangalore with frequent travel to Mumbai, Hyderabad, and Pune for work and weekend getaways. Currently a Product Engineer at Microsoft building scalable cloud solutions, and a remote tech mentor at Codebloom helping young developers grow. Focused on innovation, growth, remote collaboration, work-life balance; described as fast-paced, tech-driven, globally",
+        "currentCities": [
+            "ghf"
+        ],
+        "currentOrganizations": [
+            {
+                "name": "dfgs",
+                "role": "fghf",
+                "_id": "6902eff26e579da947134a88"
+            }
+        ],
+        "frequentTravelCities": [],
+        "currentLifeTags": [
+            "dfg",
+            "iu",
+            "jk",
+            "m",
+            "uiui",
+            "uyij"
+        ],
+        "videoUrl": "https://s3.ap-south-1.amazonaws.com/sm-360-testing/SM360/onboarding/6901beba38dd3d9d1267cf04/6902ef246e579da947134a67/recorded-video-1761799969491.webm?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAVQDFOWWGJECMBQQU%2F20260415%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260415T121214Z&X-Amz-Expires=900&X-Amz-Signature=92acc4d0014f53a9aa73473704f2a1762de2f990692e488ae73bb9e7d641084d&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "selectedThumbnailUrl": "https://s3.ap-south-1.amazonaws.com/sm-360-testing/SM360/onboarding/6901beba38dd3d9d1267cf04/6902ef246e579da947134a67/thumbnails/6902ef246e579da947134a67_thumbnail_3.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAVQDFOWWGJECMBQQU%2F20260415%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260415T121213Z&X-Amz-Expires=900&X-Amz-Signature=2682159e232e95df2958d99f3a7f25f7ef6aff26d1d3508bac237cf2e26a35a0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "profilePicture": "https://s3.ap-south-1.amazonaws.com/sm-360-testing/basic-user-profile/6901beba38dd3d9d1267cf04/medium/6901beba38dd3d9d1267cf04-basicDetails-1770096912972.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAVQDFOWWGJECMBQQU%2F20260415%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260415T121214Z&X-Amz-Expires=900&X-Amz-Signature=cbbde1b296717d261c50c71810e614fb56db3d26f5fbc14f8b119193b5b9f2ec&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "fileType": "video"
+    },
+    "profileVisibility": "public_profile",
+    "isProfileDisabled": false
+}
